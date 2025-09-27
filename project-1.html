@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crackers&#x1F358;</title>
+    <style>
+      body {
+        background: linear-gradient(to right, #ffecd2 0%, #fcb69f 100%);
+      }
+      h1 {
+        text-align: center;
+        color: #45171d;
+      }
+      h2 {
+        text-align: center;
+        border: 1px solid #45171d;
+        padding: 15px;
+        font-size: 18px;
+        border-radius: 6px;
+      }
+      img {
+        display: block;
+        max-width: 100%;
+        margin: 0 auto;
+        border-radius: 12px;
+        height: 450px;
+      }
+      p {
+        line-height: 1.5;
+        font-size: 12px;
+        margin: 20px 0 10px;
+      }
+      a {
+        color: #45171d;
+        text-decoration: none;
+        font-size: 12px;
+      }
+      a:hover {
+        text-decoration: underline;
+      }
+      button {
+        display: block;
+        margin: 20px auto;
+        background: #45171d;
+        color: #ffff;
+        font-size: 18px;
+        padding: 15px 20px;
+        border: none;
+        border-radius: 12px;
+        box-shadow: 5px 5px 10px rgba(0, 0, 0, 0.3);
+        transition: all 200ms ease-in-out;
+      }
+      button:hover {
+        opacity: 0.9;
+        cursor: pointer;
+      }
+      .free {
+        text-align: center;
+      }
+      .plus {
+        max-width: 600px;
+        margin: 0 auto;
+        padding: 30px 60px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="plus">
+      <h1><strong>CRACKERS</strong></h1>
+      <h2><em>Crackers</em> are my weakness</h2>
+      <br />
+      <img
+        src="https://www.thissavoryvegan.com/wp-content/uploads/2022/12/baked-seasoned-ritz-crackers-3-683x1024.jpg"
+        alt="Crackers"
+      />
+      <hr />
+      <p>
+        A cracker is a flat, dry baked biscuit typically made with flour.
+        Flavorings or seasonings, such as salt, herbs, seeds, or cheese, may be
+        added to the dough or sprinkled on top before or after baking. Crackers
+        are often branded as a nutritious and convenient way to consume a staple
+        food or cereal grain.
+      </p>
+      <hr />
+      <a href="https://en.wikipedia.org/wiki/Cracker_(food)" target="_blank">
+        Learn more on wikipedia
+      </a>
+      <button>&#x1F449;Buy crackers</button>
+      <p class="free">This page was built by Karabo Khoza</p>
+    </div>
+    <script>
+      function buy() {
+        let name = prompt("What is your name?");
+        let email = prompt("What is your email address?");
+        let age = prompt("How old are you?");
+        if (age >= 18) {
+          alert(
+            "😍Thank you " +
+              name +
+              "! We'll contact you via " +
+              email +
+              ". Meanwhile browse through a variety of crackers! "
+          );
+        } else {
+          alert("🫠Sorry " + name + ", Please ask your parents to buy for you");
+        }
+      }
+
+      let buyButton = document.querySelector("button");
+
+      buyButton.addEventListener("click", buy);
+    </script>
+  </body>
+</html>
